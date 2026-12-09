@@ -1,5 +1,5 @@
 {
-	"name": "simple-cached-proxy-worker-cloudflare",
+	"name": "@flarebits/cache-proxy",
 	"version": "0.0.0",
 	"private": true,
 	"scripts": {
